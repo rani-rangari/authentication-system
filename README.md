@@ -4,7 +4,7 @@
 
 Made by [Rani Rangari](https://linkedin.com/in/rani-rangari) • [EdgeCaseExchange](https://edgecaseexchange.com)
 
-A React + Spring Boot + MySQL boilerplate implementing secure email/password login, registration, token refresh, and logout.
+A React + Spring Boot + MySQL repository implementing email/password login, registration, token refresh, and logout.
 
 <br/>
 
