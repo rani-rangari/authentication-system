@@ -74,11 +74,3 @@ cd frontend
 npm install
 npm run dev
 ```
-
----
-
-## 🚀 Need social logins?
-
-Get **Google, GitHub, & Magic Link** sign-in ready to go.
-
-[Join the Waitlist →](https://edgecaseexchange.com/premium-authentication)
