@@ -6,11 +6,10 @@ const HomePage = () => {
     <div className="flex flex-col items-center justify-center py-20 text-center">
       {/* Heading */}
       <h1 className="text-4xl md:text-6xl font-extrabold text-gray-900 mb-6">
-        Secure <span className="text-blue-600">Authentication</span> Module
+        <span className="text-blue-600">Authentication</span> Module
       </h1>
       
       <p className="text-lg text-gray-600 max-w-2xl mb-10">
-        A professional-grade authentication system built with a modern tech stack. 
         Featuring seamless integration between React, Spring Boot, and MySQL.
       </p>
 
