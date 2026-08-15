@@ -1,62 +1,111 @@
-import { Link } from 'react-router-dom';
-import { ShieldCheck, Database, LayoutTemplate } from 'lucide-react';
 
-const HomePage = () => {
+import {
+  ArrowUpRight,
+  Code2,
+  Info,
+} from "lucide-react";
+
+
+export const CoreTechSpecs: React.FC = () => {
+
+  const specs = [
+    "JWT Authentication Architecture",
+    "REST API Endpoints (Signup, Login, Logout)",
+  ];
+
   return (
-    <div className="flex flex-col items-center justify-center py-20 text-center">
-      {/* Heading */}
-      <h1 className="text-4xl md:text-6xl font-extrabold text-gray-900 mb-6">
-        <span className="text-blue-600">Authentication</span> Module
-      </h1>
+    <main className="max-w-3xl mx-auto space-y-8 pt-8 sm:pt-0 bg-white text-gray-900 px-4 text-left mt-6">
       
-      <p className="text-lg text-gray-600 max-w-2xl mb-10">
-        Featuring seamless integration between React, Spring Boot, and MySQL.
-      </p>
+      {/* Hero & Tech Stack Badges */}
+      <section className="space-y-4">
+        <div className="flex flex-wrap gap-2 text-[11px] font-mono font-bold tracking-wide">
+          <span className="px-2.5 py-1 rounded-md bg-teal-50 border border-teal-200 text-teal-700 shadow-sm">
+            React (Frontend UI)
+          </span>
+          <span className="px-2.5 py-1 rounded-md bg-gray-100 border border-gray-200 text-gray-700">
+            Target Stack: Spring Boot + MySQL
+          </span>
+        </div>
 
-      {/* Feature Cards */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12 w-full max-w-4xl">
-        <FeatureCard 
-          icon={<LayoutTemplate className="w-8 h-8 text-blue-500" />} 
-          title="React Frontend" 
-          description="Responsive UI with Tailwind CSS and secure routing." 
-        />
-        <FeatureCard 
-          icon={<ShieldCheck className="w-8 h-8 text-blue-500" />} 
-          title="Spring Boot API" 
-          description="Robust backend with JWT authentication and security." 
-        />
-        <FeatureCard 
-          icon={<Database className="w-8 h-8 text-blue-500" />} 
-          title="MySQL Database" 
-          description="Reliable data persistence for user credentials." 
-        />
-      </div>
+        <h1 className="text-3xl md:text-4xl font-extrabold tracking-tight text-gray-900">
+          Core Authentication Module
+        </h1>
 
-      {/* CTA Buttons */}
-      <div className="flex gap-4">
-        <Link 
-          to="/signup" 
-          className="px-8 py-3 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition"
-        >
-          Get Started
-        </Link>
-        <Link 
-          to="/login" 
-          className="px-8 py-3 bg-white text-blue-600 font-semibold border border-blue-600 rounded-lg hover:bg-blue-50 transition"
-        >
-          Login
-        </Link>
-      </div>
-    </div>
+        <p className="text-base md:text-lg text-gray-600 leading-relaxed">
+          Stateless Gateway — Email & Password setup to secure your MVP instantly.
+        </p>
+
+        {/* Clear Deployment & Architecture Disclaimer Banner */}
+    <div className="flex items-start gap-2.5 px-4 py-2.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-xs font-medium max-w-xl">
+  <Info className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
+  <span>
+    <strong>UI Preview Note:</strong> This Vercel build runs the standalone React frontend
+    with client-side mock auth state. The full Spring Boot & MySQL
+    backend code is in the repository.
+  </span>
+</div>
+      </section>
+
+      {/* Technical Specifications Section */}
+      <section className="space-y-4">
+        <h2 className="text-xs font-bold uppercase tracking-wider text-gray-500">
+          Technical Specifications Included:
+        </h2>
+        <ul className="space-y-3">
+          {specs.map((item, i) => (
+            <li key={i} className="flex items-center gap-3">
+              <span className="w-2 h-2 bg-emerald-500 rounded-full shrink-0" />
+              <span className="font-semibold text-sm text-gray-800">
+                {item}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {/* Primary Actions Section */}
+      <section className="space-y-4">
+        <h2 className="text-xs font-bold uppercase tracking-wider text-gray-500">
+          Explore
+        </h2>
+
+        {/* Left-Aligned GitHub Card */}
+        <div>
+          <a
+            href="https://github.com/rani-rangari/authentication-system"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group relative flex flex-col justify-between p-6 rounded-2xl bg-purple-50/40 border border-purple-200 hover:border-purple-400 hover:bg-purple-50 transition-all duration-200 shadow-sm hover:shadow-md w-full max-w-md"
+          >
+            <div>
+              <div className="flex items-center justify-between mb-4">
+                <span className="p-2.5 rounded-xl bg-purple-100 text-purple-700 border border-purple-200">
+                  <Code2 className="w-4 h-4" />
+                </span>
+                <span className="text-[10px] font-bold text-purple-700 uppercase tracking-wider">
+                  Full Repository
+                </span>
+              </div>
+
+              <h3 className="text-base font-bold text-gray-900 mb-1">
+                Explore Full Source Code
+              </h3>
+
+              <p className="text-xs text-gray-600 leading-normal">
+                Access full-stack React, Spring Boot & SQL code.
+              </p>
+            </div>
+
+            <div className="mt-5 flex items-center gap-1.5 text-xs font-bold text-purple-700">
+              <span>View Repo on GitHub</span>
+              <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            </div>
+          </a>
+        </div>
+      </section>
+
+    </main>
   );
 };
 
-const FeatureCard = ({ icon, title, description }: { icon: any, title: string, description: string }) => (
-  <div className="p-6 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition">
-    <div className="flex justify-center mb-4">{icon}</div>
-    <h3 className="text-xl font-bold mb-2">{title}</h3>
-    <p className="text-gray-500">{description}</p>
-  </div>
-);
-
-export default HomePage;
+export default CoreTechSpecs;
