@@ -1,10 +1,10 @@
 <div align="center">
 
-# Authentication System
+# Core Authentication Module
 
-Made by [Rani Rangari](https://linkedin.com/in/rani-rangari) • [EdgeCaseExchange](https://edgecaseexchange.com)
+Made by [Rani Rangari](https://linkedin.com/in/rani-rangari) • [EdgeCaseExchange](https://edgecaseexchange.com/authentication)
 
-A React + Spring Boot + MySQL repository implementing email/password login, registration, token refresh, and logout.
+Stateless Gateway — Email & Password setup to secure your MVP instantly.
 
 <br/>
 
@@ -13,6 +13,13 @@ A React + Spring Boot + MySQL repository implementing email/password login, regi
 ![MySQL](https://img.shields.io/badge/MySQL-8.x-4479A1?style=flat&logo=mysql&logoColor=white)
 
 </div>
+
+---
+
+## Technical Specifications Included:
+
+- JWT Authentication 
+- REST Endpoints (Signup, Login, Logout)
 
 ---
 
