@@ -6,12 +6,6 @@ Made by [Rani Rangari](https://linkedin.com/in/rani-rangari) • [EdgeCaseExchan
 
 Stateless Gateway — Email & Password setup to secure your MVP instantly.
 
-<br/>
-
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.x-6DB33F?style=flat&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-18%2B-20232A?style=flat&logo=react&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-8.x-4479A1?style=flat&logo=mysql&logoColor=white)
-
 </div>
 
 ---
@@ -25,7 +19,7 @@ Stateless Gateway — Email & Password setup to secure your MVP instantly.
 
 ## Getting Started
 
-This is a full-stack application. To run it locally, you can choose between **Docker** (recommended for instant setup) or **Manual Setup**.
+This is a full-stack application. You can choose between **Docker** (recommended for instant setup) or **Manual Setup**.
 
 ### 🐳 Option 1: Docker Quickstart (Recommended)
 
@@ -47,7 +41,7 @@ Spin up the entire full-stack ecosystem with a single command.
 
 ### 💻 Option 2: Manual Local Setup
 
-If running bare-metal, ensure you have **Node.js (v18+)**, **Java (JDK 21+)**, and an active **MySQL** server instance running locally.
+Ensure you have **Node.js (v18+)**, **Java (JDK 21+)**, and an active **MySQL** server instance running locally.
 
 ### 1. Configure Environment Profiles
 Open `backend/src/main/resources/application.properties`, activate the local profile, and append your database and JWT credentials:
