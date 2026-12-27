@@ -2,9 +2,9 @@
 
 # Core Authentication Module
 
-Made by [Rani Rangari](https://linkedin.com/in/rani-rangari) • [EdgeCaseExchange](https://edgecaseexchange.com/authentication)
+Built by [Rani Rangari](https://linkedin.com/in/rani-rangari) • [EdgeCaseExchange](https://edgecaseexchange.com/authentication)
 
-Stateless Gateway — Email & Password setup to secure your MVP instantly.
+Email and password authentication with core session handling.
 
 </div>
 
@@ -14,6 +14,7 @@ Stateless Gateway — Email & Password setup to secure your MVP instantly.
 
 - JWT Authentication 
 - REST Endpoints (Signup, Login, Logout)
+- **Frontend Auth Form:** React login/signup flow in `frontend/` connected to the REST endpoints.
 
 ---
 
