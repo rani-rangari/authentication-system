@@ -4,7 +4,7 @@
 
 Built by [Rani Rangari](https://linkedin.com/in/rani-rangari) • [EdgeCaseExchange](https://edgecaseexchange.com/authentication)
 
-Email and password authentication with core session handling.
+Full-stack starter for email and password authentication using **Java 21**, **Spring Boot**, **React**, and **MySQL**.
 
 </div>
 
@@ -29,13 +29,13 @@ Spin up the entire full-stack ecosystem with a single command.
 1. Ensure your backend configuration profile is set to Docker in `backend/src/main/resources/application.properties`:
 
 ```properties
-   spring.profiles.active=docker
+spring.profiles.active=docker
 ```
 
 2. Launch the containerized stack:
 
 ```bash
-   docker-compose up --build -d
+docker-compose up --build -d
 ```
 
 ---
@@ -76,3 +76,9 @@ cd frontend
 npm install
 npm run dev
 ```
+
+---
+
+## Extended Architecture
+
+For OAuth2 (Google/GitHub), provider collision handling, atomic magic links, device session revocation, and security audit logging, see the [architecture reference repo](https://github.com/rani-rangari/user-authentication-module) or the full write-up on [EdgeCaseExchange](https://www.edgecaseexchange.com/user-authentication).
